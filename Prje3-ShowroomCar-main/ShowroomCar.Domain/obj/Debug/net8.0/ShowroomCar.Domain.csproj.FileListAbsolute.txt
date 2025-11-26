@@ -1,0 +1,34 @@
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.deps.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.AssemblyInfoInputs.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.AssemblyInfo.cs
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.sourcelink.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\refint\ShowroomCar.Domain.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Domain\obj\Debug\net8.0\ref\ShowroomCar.Domain.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.deps.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.AssemblyInfoInputs.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.AssemblyInfo.cs
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\refint\ShowroomCar.Domain.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ref\ShowroomCar.Domain.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.deps.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.AssemblyInfoInputs.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.AssemblyInfo.cs
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.csproj.CoreCompileInputs.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\refint\ShowroomCar.Domain.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ShowroomCar.Domain.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Domain\obj\Debug\net8.0\ref\ShowroomCar.Domain.dll

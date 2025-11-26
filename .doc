@@ -1,0 +1,62 @@
+Admin tạo phiếu nhập (PO) --> 
+Xe về tạo phiếu nhận (GR) --> 
+Nhận xe xong tạo phiếu kiểm tra xe (SO) --> 
+xe thông qua vào kho với trạng thái In Stock (Được bán) còn xe không thông qua sẽ tạo phiếu trả xe --> 
+Khách mua hàng tạo đơn hàng (Sales Order) --> 
+Khách đồng ý mua tạo hóa đơn (Invoice) --> 
+Khách thanh toán xong tạo Payment để thống kêS
+
+
+┌─────────────────────────────────────────────────────────┐
+│ 1. CUSTOMER SUBMITS REQUEST                             │
+│    Form: Name, Email, Phone, VisitDate                 │
+│    → Status: "NEW"                                      │
+└─────────────────┬─────────────────────────────────────┘
+                  │
+                  ▼
+┌─────────────────────────────────────────────────────────┐
+│ 2. EMPLOYEE REVIEWS REQUEST                             │
+│    GET /api/vehiclerequests?status=NEW                  │
+└─────────────────┬─────────────────────────────────────┘
+                  │
+        ┌─────────┴─────────┐
+        │                   │
+        ▼                   ▼
+┌───────────────┐   ┌──────────────────────┐
+│ CÓ XE TRONG   │   │ KHÔNG CÓ XE TRONG    │
+│ KHO?  CONFIRM │   │ KHO?     CREATE PO   │
+└───────┬───────┘   └──────────┬───────────┘
+        │                      │
+        ▼                      ▼
+┌───────────────┐   ┌──────────────────────┐
+│ Assign Vehicle│   │ Create PO            │
+│ → RESERVED    │   │ → PO_CREATED         │
+└───────┬───────┘   └──────────┬───────────┘
+        │                      │
+        │                      ▼
+        │              ┌──────────────────────┐
+        │              │ PO Workflow:          │
+        │              │ DRAFT → PENDING       │
+        │              │ → RECEIVING           │
+        │              │ → Create GR           │
+        │              │ → Vehicles IN_STOCK   │ 
+        │              └──────────┬────────────┘
+        │                         │
+        └─────────┬───────────────┘
+                  │
+                  ▼
+        ┌──────────────────────┐
+        │ CREATE SALES ORDER    │
+        │ → ALLOCATED           │
+        └──────────┬────────────┘
+                  │
+                  ▼
+        ┌──────────────────────┐
+        │ CONFIRM SALES ORDER   │
+        │ → SOLD                │
+        │ → Create Invoice      │
+        │ → COMPLETED           │
+        └───────────────────────┘
+
+
+        Vehicle Đổi trang thái sang ReSERved

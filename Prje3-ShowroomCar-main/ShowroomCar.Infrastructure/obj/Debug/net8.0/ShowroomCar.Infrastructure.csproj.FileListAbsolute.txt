@@ -1,0 +1,52 @@
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.deps.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.runtimeconfig.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.AssemblyInfo.cs
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.sourcelink.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\Showroom.7EE9B788.Up2Date
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\refint\ShowroomCar.Infrastructure.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.genruntimeconfig.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Infrastructure\obj\Debug\net8.0\ref\ShowroomCar.Infrastructure.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.deps.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.runtimeconfig.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.AssemblyInfo.cs
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\Showroom.7EE9B788.Up2Date
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\refint\ShowroomCar.Infrastructure.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.genruntimeconfig.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ref\ShowroomCar.Infrastructure.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.deps.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.runtimeconfig.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Domain.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.csproj.AssemblyReference.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.AssemblyInfoInputs.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.AssemblyInfo.cs
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.csproj.CoreCompileInputs.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\Showroom.7EE9B788.Up2Date
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\refint\ShowroomCar.Infrastructure.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ShowroomCar.Infrastructure.genruntimeconfig.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Infrastructure\obj\Debug\net8.0\ref\ShowroomCar.Infrastructure.dll

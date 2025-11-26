@@ -1,0 +1,314 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Api\\ShowroomCar.Api.csproj": {}
+  },
+  "projects": {
+    "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Api\\ShowroomCar.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Api\\ShowroomCar.Api.csproj",
+        "projectName": "ShowroomCar.Api",
+        "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Api\\ShowroomCar.Api.csproj",
+        "packagesPath": "C:\\Users\\Hai Long\\.nuget\\packages\\",
+        "outputPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Hai Long\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Application\\ShowroomCar.Application.csproj": {
+                "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Application\\ShowroomCar.Application.csproj"
+              },
+              "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\ShowroomCar.Infrastructure.csproj": {
+                "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\ShowroomCar.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.4, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.15, )"
+            },
+            "QuestPDF": {
+              "target": "Package",
+              "version": "[2025.7.4, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Application\\ShowroomCar.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Application\\ShowroomCar.Application.csproj",
+        "projectName": "ShowroomCar.Application",
+        "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Application\\ShowroomCar.Application.csproj",
+        "packagesPath": "C:\\Users\\Hai Long\\.nuget\\packages\\",
+        "outputPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Hai Long\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\ShowroomCar.Domain.csproj": {
+                "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\ShowroomCar.Domain.csproj"
+              },
+              "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\ShowroomCar.Infrastructure.csproj": {
+                "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\ShowroomCar.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Mapster": {
+              "target": "Package",
+              "version": "[7.4.0, )"
+            },
+            "Mapster.DependencyInjection": {
+              "target": "Package",
+              "version": "[1.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\ShowroomCar.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\ShowroomCar.Domain.csproj",
+        "projectName": "ShowroomCar.Domain",
+        "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\ShowroomCar.Domain.csproj",
+        "packagesPath": "C:\\Users\\Hai Long\\.nuget\\packages\\",
+        "outputPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Hai Long\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\ShowroomCar.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\ShowroomCar.Infrastructure.csproj",
+        "projectName": "ShowroomCar.Infrastructure",
+        "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\ShowroomCar.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Hai Long\\.nuget\\packages\\",
+        "outputPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Hai Long\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\ShowroomCar.Domain.csproj": {
+                "projectPath": "E:\\frontend\\Prje3-ShowroomCar-main\\ShowroomCar.Domain\\ShowroomCar.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[8.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

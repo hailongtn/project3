@@ -1,0 +1,232 @@
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.staticwebassets.endpoints.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.exe
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.deps.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.runtimeconfig.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Mapster.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Mapster.Core.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Mapster.DependencyInjection.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\MySqlConnector.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Application.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Infrastructure.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Application.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.csproj.AssemblyReference.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.AssemblyInfoInputs.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.AssemblyInfo.cs
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.csproj.CoreCompileInputs.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.sourcelink.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\scopedcss\bundle\ShowroomCar.Api.styles.css
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.ShowroomCar.Api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.ShowroomCar.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.ShowroomCar.Api.props
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ShowroomCar.Api.props
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ShowroomCar.Api.props
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\Showroom.4647529F.Up2Date
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\refint\ShowroomCar.Api.dll
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.pdb
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.genruntimeconfig.cache
+C:\Users\Public\Project\ShowroomCar\ShowroomCar.Api\obj\Debug\net8.0\ref\ShowroomCar.Api.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.exe
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.deps.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.runtimeconfig.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Mapster.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Mapster.Core.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Mapster.DependencyInjection.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\MySqlConnector.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Application.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Domain.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Infrastructure.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Application.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.csproj.AssemblyReference.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.AssemblyInfoInputs.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.AssemblyInfo.cs
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.csproj.CoreCompileInputs.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.ShowroomCar.Api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.ShowroomCar.Api.props
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ShowroomCar.Api.props
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ShowroomCar.Api.props
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\scopedcss\bundle\ShowroomCar.Api.styles.css
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\Showroom.4647529F.Up2Date
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\refint\ShowroomCar.Api.dll
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.pdb
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.genruntimeconfig.cache
+C:\Users\Hai Long\Desktop\Prje3-ShowroomCar-main\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ref\ShowroomCar.Api.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\appsettings.Development.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\appsettings.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.exe
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.deps.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.runtimeconfig.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Api.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Mapster.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Mapster.Core.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Mapster.DependencyInjection.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\MySqlConnector.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Application.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Domain.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Infrastructure.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Application.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Infrastructure.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\ShowroomCar.Domain.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.csproj.AssemblyReference.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.GeneratedMSBuildEditorConfig.editorconfig
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.AssemblyInfoInputs.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.AssemblyInfo.cs
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.csproj.CoreCompileInputs.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.MvcApplicationPartsAssemblyInfo.cs
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.MvcApplicationPartsAssemblyInfo.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.build.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.development.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.ShowroomCar.Api.Microsoft.AspNetCore.StaticWebAssets.props
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.ShowroomCar.Api.props
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ShowroomCar.Api.props
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ShowroomCar.Api.props
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\staticwebassets.pack.json
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\scopedcss\bundle\ShowroomCar.Api.styles.css
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\Showroom.4647529F.Up2Date
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\refint\ShowroomCar.Api.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.pdb
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ShowroomCar.Api.genruntimeconfig.cache
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\obj\Debug\net8.0\ref\ShowroomCar.Api.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\LatoFont\OFL.txt
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\QuestPDF.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\linux-arm64\native\libqpdf.so
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libqpdf.so
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\linux-x64\native\libqpdf.so
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\osx-arm64\native\libqpdf.dylib
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\osx-x64\native\libqpdf.dylib
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x64\native\QuestPdfSkia.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x64\native\libstdc++-6.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x64\native\libwinpthread-1.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x64\native\qpdf.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x64\native\zlib1.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x86\native\QuestPdfSkia.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x86\native\libstdc++-6.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x86\native\libwinpthread-1.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x86\native\qpdf.dll
+E:\frontend\Prje3-ShowroomCar-main\ShowroomCar.Api\bin\Debug\net8.0\runtimes\win-x86\native\zlib1.dll
